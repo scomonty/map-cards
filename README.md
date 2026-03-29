@@ -1,6 +1,8 @@
 Map Cards App
 A React application that displays location-based cards with filtering & search.
 
+live demo at: https://cards-one-hazel.vercel.app/
+
 React (Vite)
 Redux (state management)
 Reselect (memoized selectors)
